@@ -1,0 +1,20 @@
+"""Graphite colour tokens shared by the widgets and the QSS theme."""
+
+from __future__ import annotations
+
+BG = "#121417"
+HEADER = "#15181D"
+SURFACE = "#171A1F"
+SURFACE_RAISED = "#1B1F25"
+SURFACE_HOVER = "#222831"
+BORDER = "#242932"
+BORDER_SOFT = "#262C34"
+BORDER_STRONG = "#37414C"
+TEXT = "#E6E9ED"
+TEXT_MUTED = "#8D96A4"
+TEXT_FAINT = "#6C7482"
+ACCENT = "#7FA8C9"
+ACCENT_STRONG = "#A7C8DF"
+SUCCESS = "#8FCBA3"
+DANGER = "#D08A82"
+WARNING = "#DAC08F"
